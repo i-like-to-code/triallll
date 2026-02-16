@@ -1,0 +1,8 @@
+
+{
+  "name": "VSM CRM",
+  "description": "Comprehensive sales and operations automation for specialized decoration services, featuring automated lead extraction, project tracking, and financial management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
